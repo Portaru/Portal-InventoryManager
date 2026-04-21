@@ -8,6 +8,6 @@ public class tesingstuff {
 //its red cuz nothing is imported. i
 
 
-    CLIENT.interactionManager.clickSlot(CLIENT.player.playerScreenHandler.syncId, destination, source, SlotActionType.SWAP, CLIENT.player);
+    CLIENT.interactionManager.clickSlot(CLIENT.player.playerScreenHandler.syncId, destination, source, SlotActionType.SWAP, CLIENT.player); moidmndsna[nsdignzdsggit]
 
 }
