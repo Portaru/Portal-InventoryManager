@@ -32,10 +32,10 @@ public class PlayerData {
 //		name = Theirname;
 //	}
 //sorry the 	
-	public static void UpdateData (boolean win, String Thegamemode, String Theirname, String WhatTier) {
+	public static void UpdateData (boolean win, String Thegamemode, String Theirname) {
 		ID++;
 		won = win;
-		Tier = WhatTier;
+	//	Tier = WhatTier;
 		gamemode = Thegamemode;
 		name = Theirname;
 	}
@@ -44,12 +44,10 @@ public class PlayerData {
 		ID = 0;
 	}
 	
-	public static void recordData() {
-		String tempName = "Marlowww";
-		String tempTier = "HT4";
-		String tempgamemode = "Sword";
+	public static void recordData(String tempName , String tempgamemode) {
+
 		boolean tempwin = false;
-		UpdateData(tempwin, tempgamemode, tempName, tempTier);
+		UpdateData(tempwin, tempgamemode, tempName);
 		String fileName = ID + ".txt";
 		try (FileWriter writer = new FileWriter(fileName)) {
 			writer.write(name + "\n" + Tier + "\n" + won + "\n" + gamemode);

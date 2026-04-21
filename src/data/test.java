@@ -10,8 +10,12 @@ public class test {
         //fight ends with me
         //String Username = Parsing.getUsername("47b4b043-7ff4-42d1-9cc7-b9adca70e1e1");
 
-        System.out.println(Parsing.getTier("47b4b043-7ff4-42d1-9cc7-b9adca70e1e1", "mace")); //for gamemode
-        boolean win = false;
+        PlayerData.recordData("PortalHD", "nethop"); //for gamemode
+        PlayerData.recordData("PortalHD", "vanilla"); //for gamemode
+        PlayerData.recordData("PortalHD", "vanilla"); //for gamemode
+        PlayerData.recordData("PortalHD", "mace"); //for gamemode
+
+        //boolean win = false;
 
 
         //PortalHD UUID: 47b4b043-7ff4-42d1-9cc7-b9adca70e1e1

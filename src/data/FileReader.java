@@ -35,6 +35,13 @@ public class FileReader {
 		Path folder = Paths.get(gamemode);
 		
 		if (!Files.exists(folder)) {
+            if (!Files.exists(Paths.get("gamemodes.txt"))) {
+                File gamemodeCreator = new File("gamemodes.txt");
+                //checks if gamemodes exists. If it doesnt exist, the code will creat the file. This prevents the file from being preinstalled (doesnt really matter lowkey
+            }
+            FileWriter gamemodeWritier = new FileWriter("gamemodes.txt",true);
+            gamemodeWritier.write("\n" + gamemode);
+            gamemodeWritier.close();
 			Files.createDirectories(folder);
 		}
 		
